@@ -304,11 +304,11 @@ importers:
         specifier: workspace:*
         version: link:vendor/wasm-tools-wasm32-wasi
       '@void/md':
-        specifier: 1.15.0
-        version: 1.15.0(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(void@1.15.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7))
+        specifier: 1.16.0
+        version: 1.16.0(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(void@1.16.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7))
       '@void/react':
-        specifier: 1.15.0
-        version: 1.15.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(void@1.15.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7))
+        specifier: 1.16.0
+        version: 1.16.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(void@1.16.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7))
       buffer:
         specifier: ^6.0.0
         version: 6.0.3
@@ -322,8 +322,8 @@ importers:
         specifier: ^4.0.2
         version: 4.6.0
       void:
-        specifier: 1.15.0
-        version: 1.15.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7)
+        specifier: 1.16.0
+        version: 1.16.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7)
       wabt:
         specifier: ^1.0.39
         version: 1.0.39
@@ -457,6 +457,14 @@ packages:
 
   '@cloudflare/sandbox@1.0.3':
     resolution: {integrity: sha512-QbpiKDVztiRSG3CETxsocYc16CviM0tV2DzPU9MIcAX09Ee+j7MDS5ec6gJfMCv+rDd1hOGvOJOQ4ztCTuZj2Q==}
+
+  '@cloudflare/test-server@0.1.8':
+    resolution: {integrity: sha512-213D0ZM/FpeewJQedbR+aRJE5jc+aZ1M2znROC2qyIGZOI/wjfFEyLOxtd9uE68pFPcmBke9XOc4CnOHqmeXpg==}
+    peerDependencies:
+      '@cloudflare/workers-types': ^5.20261201.1
+    peerDependenciesMeta:
+      '@cloudflare/workers-types':
+        optional: true
 
   '@cloudflare/unenv-preset@2.16.2':
     resolution: {integrity: sha512-JBP1+Z7ZSNG/d4mRP+y8VC5dka3tZVMLEZRvS+rzQ4DGV1EoxRFQckcJTTkXbHSQiTj0DtNI01Zwb/V2fX0mvQ==}
@@ -2502,34 +2510,34 @@ packages:
       oxc-transform-react:
         optional: true
 
-  '@void/deploy-cloudflare@1.15.0':
-    resolution: {integrity: sha512-08t09JetsWW3vYvqqVhW87PzlFKkCd4IAnn04mgIBbMc2eZ2KWZcuKmjcOLbpwPu1pYrQUpA1MTxTIY4iWLsRw==}
+  '@void/deploy-cloudflare@1.16.0':
+    resolution: {integrity: sha512-0rOFNd3RiM9amP2BUsrdm9MiY9gp+uKnIwM7ZUBTF3N9DWbojCeyhFSOvZmUDZq1JnfUxaMhyMTohBpE83OoYQ==}
 
-  '@void/deploy-core@1.15.0':
-    resolution: {integrity: sha512-EgStIO8srmBH8qv/7mYDISlFDY0HPuA+/OKvDuQ6ue6eIGmA6ebeuqPRuLDuVvLgAiz+9OwdXrMzWZyXjyazeg==}
+  '@void/deploy-core@1.16.0':
+    resolution: {integrity: sha512-iPthmwv/BSVex3lK65sSkc4t+NGj902KGmR/ER+7WHbypPP08Rr9kSkgnBdwCqOQZFTbmyxp2sImMwdAEPpZyw==}
 
-  '@void/edge@1.15.0':
-    resolution: {integrity: sha512-Tw2Kj8PphWTuLpC7L7q5VCmULJAhUfQdWvNReERw90S312vFkaewAYv3kOM5RcNe74aluLHaVr9Qc9SZQuJLHw==}
+  '@void/edge@1.16.0':
+    resolution: {integrity: sha512-b14DOgItyUHG/UZo0WeG9VQZaEZV3pFa6E8QKrh3CZTvJ15V+q6/RHg0uPpfe5/gS/wlDjLdwB//MoW4uyuciA==}
 
-  '@void/isr@1.15.0':
-    resolution: {integrity: sha512-GW9FPOUyzVFZSpnG1Imjy0p/Qvs7M5n5LfgBpue+WM7z/vJJfhodJAb4eF+kTO9jLNJHuRKfhV15ppPpRpdZAA==}
+  '@void/isr@1.16.0':
+    resolution: {integrity: sha512-wCVDfNn2kOmeBa3TCX8d8OhYilemeeQ1MIfSlXvom59NmplTYBd5XgV37+OgyOfAFlX+AfYWopfSblAcff4OLA==}
 
-  '@void/md@1.15.0':
-    resolution: {integrity: sha512-333sFnMCpx1pWNJbCxv3fPXGOtKvzZNUCX9yxEQvrgciSSGpXu4Eu5bSPZZbXIzl5Y8cG1skA9iNL5BTQecfMw==}
+  '@void/md@1.16.0':
+    resolution: {integrity: sha512-PYEzpcp0BHm0RrKtzVWwMzzHXk9nIMalDWmqlAj3lM+BgXVHZenzved155qUgS38FHzaMrS2MX56/Ti+xC59ZQ==}
     peerDependencies:
       vite: ^8.0.0
-      void: 1.15.0
+      void: 1.16.0
 
-  '@void/platform@1.15.0':
-    resolution: {integrity: sha512-5vLHFHm8V2SE2iE76zs7AmC7eJnlp6CnoES/sipRzV5GOn7SJV//J3fTQ+mOzdfmJlZUzj7kaJlb5CsP0rKUWw==}
+  '@void/platform@1.16.0':
+    resolution: {integrity: sha512-/XJ6F4M0UYOlsr3IualI4OpyE97V2k56HQlFLOjCRHytD8MS0BY4U4BmWzitdEJlYgMpCbriZA4vgPfUUVfoGg==}
 
-  '@void/react@1.15.0':
-    resolution: {integrity: sha512-bGIsWZS6imac0VfIjFd1u3MgP0dRdfAdB3nfPTgG6plGGc9pLlLr2NNSDtJfKl9NzVycQ0+cz933K96WVxNvdA==}
+  '@void/react@1.16.0':
+    resolution: {integrity: sha512-agd91n9Sdc1RUtxB+qDsQvStn59KeWYgGLkUsPNDa6Git8A5Cvj22jl1o84DFe87tFFoGPefd5eTDHFTxqiv6w==}
     peerDependencies:
       react: ^19.0.0
       react-dom: ^19.0.0
       vite: ^8.0.0
-      void: 1.15.0
+      void: 1.16.0
 
   abbrev@3.0.1:
     resolution: {integrity: sha512-AO2ac6pjRB3SJmGJo+v5/aK6Omggp6fsLrs6wN9bd35ulu4cCwaAU9+7ZhXjeqHVkaHThLuzH0nZr0YpCDhygg==}
@@ -4048,8 +4056,8 @@ packages:
       yaml:
         optional: true
 
-  void@1.15.0:
-    resolution: {integrity: sha512-Hr7M3R+t/qztkTdKygNnNkpro6F0lgZz6n44ISY84POv2X6WHRKG47mJDRG0x1RlJ5Hdng24svKZc1D/T8Q0RQ==}
+  void@1.16.0:
+    resolution: {integrity: sha512-VQFZ6C/AjEIOSEz4VDBDfxk9RTEhxl5TZroYjb0828cVmlJ4CpHWzzQdEtnqWSYyw7MwY+cKm3JFFHNAntj0uA==}
     engines: {node: ^24.22.0 || >=26.12.0}
     hasBin: true
     peerDependencies:
@@ -4236,6 +4244,19 @@ snapshots:
     dependencies:
       aws4fetch: 1.0.20
       zod: 4.6.7
+
+  '@cloudflare/test-server@0.1.8(@cloudflare/workers-types@5.20261209.1)(@types/node@26.6.6)':
+    dependencies:
+      '@cloudflare/build-output-utils': 1.0.2
+      '@cloudflare/config': 1.1.1
+      miniflare: 5.20261208.1(@types/node@26.6.6)
+    optionalDependencies:
+      '@cloudflare/workers-types': 5.20261209.1
+    transitivePeerDependencies:
+      - '@types/node'
+      - bufferutil
+      - kerberos
+      - utf-8-validate
 
   '@cloudflare/unenv-preset@2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261208.1)':
     dependencies:
@@ -5630,23 +5651,23 @@ snapshots:
       '@rolldown/pluginutils': 1.1.2
       vite: 8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
 
-  '@void/deploy-cloudflare@1.15.0':
+  '@void/deploy-cloudflare@1.16.0':
     dependencies:
-      '@void/deploy-core': 1.15.0
+      '@void/deploy-core': 1.16.0
       jsonc-parser: 3.3.1
 
-  '@void/deploy-core@1.15.0': {}
+  '@void/deploy-core@1.16.0': {}
 
-  '@void/edge@1.15.0':
+  '@void/edge@1.16.0':
     dependencies:
-      '@void/deploy-core': 1.15.0
+      '@void/deploy-core': 1.16.0
 
-  '@void/isr@1.15.0':
+  '@void/isr@1.16.0':
     dependencies:
       '@cloudflare/workers-types': 5.20261209.1
-      '@void/edge': 1.15.0
+      '@void/edge': 1.16.0
 
-  '@void/md@1.15.0(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(void@1.15.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7))':
+  '@void/md@1.16.0(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(void@1.16.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7))':
     dependencies:
       '@pierre/highlights': 0.6.0
       gray-matter: 4.0.3
@@ -5660,22 +5681,22 @@ snapshots:
       pathslash: 0.1.0
       tinyglobby: 0.2.17
       vite: 8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
-      void: 1.15.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7)
+      void: 1.16.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7)
     transitivePeerDependencies:
       - '@types/markdown-it'
 
-  '@void/platform@1.15.0':
+  '@void/platform@1.16.0':
     dependencies:
-      '@void/deploy-core': 1.15.0
+      '@void/deploy-core': 1.16.0
       pathslash: 0.1.0
 
-  '@void/react@1.15.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(void@1.15.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7))':
+  '@void/react@1.16.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(void@1.16.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7))':
     dependencies:
       '@vitejs/plugin-react': 6.3.1(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       vite: 8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
-      void: 1.15.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7)
+      void: 1.16.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7)
     transitivePeerDependencies:
       - '@rolldown/plugin-babel'
       - babel-plugin-react-compiler
@@ -7028,22 +7049,23 @@ snapshots:
       tsx: 4.23.15
       yaml: 2.9.1
 
-  void@1.15.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7):
+  void@1.16.0(@types/node@26.6.6)(arktype@2.2.9)(kysely@0.29.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(valibot@1.5.0(typescript@7.0.2))(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)(zod@4.6.7):
     dependencies:
       '@cloudflare/build-output-utils': 1.0.2
       '@cloudflare/config': 1.1.1
       '@cloudflare/runtime-types': 1.0.3(@types/node@26.6.6)
       '@cloudflare/sandbox': 1.0.3
+      '@cloudflare/test-server': 0.1.8(@cloudflare/workers-types@5.20261209.1)(@types/node@26.6.6)
       '@cloudflare/vite-plugin': 2.0.3(@types/node@26.6.6)(vite@8.4.2(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261208.1)
       '@cloudflare/workers-auth': 0.20.0
       '@cloudflare/workers-types': 5.20261209.1
       '@cloudflare/workers-utils': 0.64.0
       '@napi-rs/keyring': 2.1.2
-      '@void/deploy-cloudflare': 1.15.0
-      '@void/deploy-core': 1.15.0
-      '@void/edge': 1.15.0
-      '@void/isr': 1.15.0
-      '@void/platform': 1.15.0
+      '@void/deploy-cloudflare': 1.16.0
+      '@void/deploy-core': 1.16.0
+      '@void/edge': 1.16.0
+      '@void/isr': 1.16.0
+      '@void/platform': 1.16.0
       better-auth: 1.7.30(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261209.1)(better-sqlite3@13.2.0)(kysely@0.29.8)(mysql2@3.26.6(@types/node@26.6.6))(pg@8.23.1))(mysql2@3.26.6(@types/node@26.6.6))(pg@8.23.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       better-sqlite3: 13.2.0
       blake3-jit: 1.1.1
